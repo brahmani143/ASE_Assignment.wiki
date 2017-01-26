@@ -10,4 +10,5 @@ Lab 1:
 **location can be shared with friends and group.**
 
 Sol:1)Figure out the classes and relationship between them in the given scenario
+
     2) Using creately UML class diagram is pictorially represented.
