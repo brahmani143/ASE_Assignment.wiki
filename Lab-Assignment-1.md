@@ -10,4 +10,7 @@ Lab 1:
 **location can be shared with friends and group.**
 
 Sol:1)Figure out the classes and relationship between them in the given scenario  
-    2) Using creately UML class diagram is pictorially represented.
+    2) Using creately UML class diagram is pictorially represented.  
+
+
+https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%201/Documentation/Class%20Daigram.PNG
