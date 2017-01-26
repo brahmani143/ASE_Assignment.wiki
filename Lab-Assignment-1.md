@@ -14,4 +14,6 @@ Sol:1)Figure out the classes and relationship between them in the given scenario
 
 ![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%201/Documentation/Class%20Daigram.PNG)
 
+ Create a repository with 2 (Source and Documentation) directories and create boards
+
 
