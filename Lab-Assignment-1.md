@@ -1,4 +1,4 @@
-Welcome to the ASE_Assignment wiki!
+Welcome to the ASE_Assignment wiki!![]( https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%201/Documentation/overview.PNG)
 
 
 Lab 1:
@@ -12,11 +12,18 @@ Lab 1:
 Sol:1)Figure out the classes and relationship between them in the given scenario  
     2) Using creately UML class diagram is pictorially represented.  
 
-![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%201/Documentation/Class%20Daigram.PNG)     
+  
 
 ### Q)Create a repository with 2 (Source and Documentation) directories and create boards,iteration and tasks and show the graph 
 created ASE_Assignment repository   
 created 3 milestones   
-created 5 issues and burn-down chart    
+created 5 issues and burn-down chart      
+![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%201/Documentation/Class%20Daigram.PNG)      
+             
+![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%201/Documentation/Milestone%201%20graph.PNG)  
+
+ ![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%201/Documentation/Milestone%202%20graph.PNG)   
+
+![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%201/Documentation/milestone%203%20%20graph.PNG)
 
 
