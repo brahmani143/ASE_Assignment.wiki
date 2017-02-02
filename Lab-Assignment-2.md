@@ -16,6 +16,8 @@ Home Page
 
 Login page
 
+![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%202/Documentation/Login.PNG)
 
+Register page
 
  
