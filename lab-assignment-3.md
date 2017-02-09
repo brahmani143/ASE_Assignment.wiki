@@ -6,7 +6,5 @@ steps executed:
 3) used **Alchemy ** api and did sentimental analysis on  selected Movie overview .
 
 
-Screenshots of wireframes:
-
-
-
+wireframes:
+![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%203/Documentation/registration.PNG)ignment/blob/master/Lab%203/Documentation/login%20page.PNG)
