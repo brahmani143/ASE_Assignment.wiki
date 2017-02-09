@@ -7,4 +7,13 @@ steps executed:
 
 
 wireframes:
-![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%203/Documentation/registration.PNG)ignment/blob/master/Lab%203/Documentation/login%20page.PNG)
+
+https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%203/Documentation/login%20wireframe.PNG
+
+![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%203/Documentation/register%20wireframe.PNG)
+
+![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%203/Documentation/mashup%20wire%20frame.PNG)
+
+Screenshots:
+![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%203/Documentation/login%20page.PNG)
+![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%203/Documentation/registration.PNG)
