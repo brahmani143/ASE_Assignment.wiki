@@ -1,5 +1,5 @@
 
-created a sign up page which  we can choose profile pic from gallery of take photo from camera. and on register we will navigate to google maps which show the current Location.
+ Task:created a sign up page which  we can choose profile pic from gallery of take photo from camera. and on register we will navigate to google maps which show the current Location. The Map Marker is the image choosen from the gallery.
 
 signup:                                                                                                                         ![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%205/Documentation/Sign%20UP.png)
 
