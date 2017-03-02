@@ -1,4 +1,4 @@
-                         #   Assignment 6 
+                         #Assignment 6 
 there are two tasks which are done in this assignment
 
 task 1: to develop a Cardboard App with additional features spatial audio,head tracking,user input handling,game
