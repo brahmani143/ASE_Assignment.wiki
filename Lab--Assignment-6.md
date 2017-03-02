@@ -25,5 +25,5 @@ To develop app and deploy in smart watch
 
 ![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%206/Documentation/text.png)
 
-https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%206/Documentation/final.png
+![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%206/Documentation/final.png)
 
