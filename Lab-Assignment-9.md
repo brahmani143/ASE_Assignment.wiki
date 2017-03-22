@@ -11,6 +11,11 @@
 
 ![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%209/Documentation/Capture%204.PNG)
 
+![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%209/Documentation/Capture%205.PNG)
+![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%209/Documentation/Capture%206.PNG)
+
+
+
 
 
 
