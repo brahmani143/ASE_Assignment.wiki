@@ -7,9 +7,9 @@
 
 ![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%209/Documentation/Capture%202.PNG)
 
-![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%209/Documentation/Capture%303.PNG)
+![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%209/Documentation/Capture%203.PNG)
 
-![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%209/Documentation/Capture%404.PNG)
+![](https://github.com/brahmani143/ASE_Assignment/blob/master/Lab%209/Documentation/Capture%204.PNG)
 
 
 
